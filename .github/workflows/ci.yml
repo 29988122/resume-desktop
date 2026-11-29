@@ -23,3 +23,4 @@ jobs:
         with:
           name: resume-desktop-win-x64
           path: artifacts/win-x64
+          retention-days: 7
